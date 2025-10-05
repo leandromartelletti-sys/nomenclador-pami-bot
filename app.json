@@ -1,0 +1,23 @@
+{
+  "name": "nomenclador-pami-bot",
+  "description": "Bot de Telegram para consultar el Nomenclador PAMI",
+  "keywords": [
+    "telegram",
+    "bot",
+    "pami",
+    "nomenclador"
+  ],
+  "env": {
+    "TELEGRAM_TOKEN": {
+      "description": "Token del bot de Telegram obtenido de @BotFather",
+      "required": true
+    }
+  },
+  "formation": {
+    "worker": {
+      "quantity": 1,
+      "size": "eco"
+    }
+  },
+  "stack": "heroku-22"
+}
